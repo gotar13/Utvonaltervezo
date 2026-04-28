@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1762091494 source:c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\cim.c
+	<stdio.h>
+	"cim.h"
+
+1762091117 c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\cim.h
+
+1764718247 source:c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\file_beolv.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"debugmalloc.h"
+	"file_beolv.h"
+
+1761910198 c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\debugmalloc.h
+	<stdbool.h>
+	<stddef.h>
+	<stdlib.h>
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdarg.h>
+	<process.h>
+	<unistd.h>
+
+1764328961 c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\file_beolv.h
+
+1765028897 source:c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\graf.c
+	"graf.h"
+	"debugmalloc.h"
+
+1764504376 c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\graf.h
+	"file_beolv.h"
+
+1765029046 source:c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\main.c
+	<stdio.h>
+	<stdlib.h>
+	"cim.h"
+	"file_beolv.h"
+	"graf.h"
+	"menu.h"
+
+1764504303 c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\menu.h
+
+1764504262 source:c:\users\gothar gergo\documents\egyetem\1felev\prog1\nagyhf\forraskodok_codeblocks\menu.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"file_beolv.h"
+	"graf.h"
+
